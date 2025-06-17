@@ -86,7 +86,7 @@ pmg::package_merge<15>(frequencies, lengths);
     )
     auto constexpr package_merge[[maybe_unused]] (
         tp_input_iterator_t          p_histogram_first,
-        tp_sentinel_iterator_t&&     p_histogram_last,
+        tp_sentinel_iterator_t       p_histogram_last,
         tp_random_access_iterator_t  p_result_first,
         tp_sized_sentinel_iterator_t p_result_last,
         tp_projection_t              p_projection = {}
