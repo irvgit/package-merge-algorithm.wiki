@@ -116,12 +116,12 @@ pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
 
 1,2) **p_projection**    - an optional projection of which returns an integer when invoked with T
 
-### return value
+### Return value
 1,2) a `std::ranges::in_out_result` containing the input range and output range being the following:
 - **success**: `{std::ranges::subrange{p_first, p_last}, p_result}`
 - **failure**: `{std::ranges::subrange{p_last, p_last}, p_result}`
 
-### template parameters:
+### Template parameters:
 1,2) **tp_max_code_length**        - the maximum length limit of the output length values.
 
 1,2) **tp_max_frequency_if_known** - (optional) the maximum input range element value if known at compile time
