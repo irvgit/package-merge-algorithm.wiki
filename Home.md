@@ -21,7 +21,7 @@ This library is:
 ```cpp
 auto frequencies = std::array{5, 10, 15, 20, 500, 1000};
 auto lengths     = decltype(frequencies){};
-pmg::package_merge<15>(frequencies, lengths);
+pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
 ```
 
 # Documentation
@@ -154,7 +154,7 @@ This is because `std::ranges_sized_sentinel_for` is more refined (an iterator pa
 ```cpp
 auto frequencies = std::array{5, 10, 15, 20, 500, 1000};
 auto lengths     = decltype(frequencies){};
-pmg::package_merge<15>(frequencies, lengths);
+pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
 std::println("input frequencies:\n\t{}\noptimal code lengths:\n\t{}", frequencies, lengths);
 ```
 
