@@ -126,7 +126,7 @@ pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
 
 1,2) **tp_max_frequency_if_known** - (optional) the maximum input range element value if known at compile time
 
-1,2) **tp_size_if_known**          - (optional) the maximum size of the input range if known at compile time
+1,2) **tp_size_if_known**          - (optional) the size of the input range if known at compile time
 
 ### Complexity:
 O(nL)-time
