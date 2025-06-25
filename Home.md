@@ -45,7 +45,7 @@ pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
                 >
             >
         > &&
-        std::integral<std::iter_difference_t<tp_random_access_iterator_t>>
+        detail::indirectly_weakly_incrementable<tp_random_access_iterator_t>
     )
     auto constexpr operator()[[maybe_unused]] (
         tp_sized_range_t&&          p_range,
@@ -64,10 +64,10 @@ pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
 (2)
 ```cpp
     template <
-        std::input_iterator                                  tp_input_iterator_t,
-        std::sentinel_for<tp_input_iterator_t>               tp_sentinel_iterator_t,
-        std::input_iterator                                  tp_random_access_iterator_t,
-        typename                                             tp_projection_t = std::identity
+        std::input_iterator                    tp_input_iterator_t,
+        std::sentinel_for<tp_input_iterator_t> tp_sentinel_iterator_t,
+        std::random_access_iterator            tp_random_access_iterator_t,
+        typename                               tp_projection_t = std::identity
     >
     requires (
         std::integral<
@@ -78,7 +78,7 @@ pmg::package_merge<15>(frequencies, std::ranges::begin(lengths));
                 >
             >
         > &&
-        std::integral<std::iter_value_t<tp_random_access_iterator_t>>
+        detail::indirectly_weakly_incrementable<tp_random_access_iterator_t>
     )
     auto constexpr operator()[[maybe_unused]] (
         tp_input_iterator_t          p_first,
