@@ -4,6 +4,8 @@ Welcome to the package-merge-algorithm wiki!
 # About:
 Produces optimal length-limited Huffman code lengths for each element in the sorted range `{p_first, p_last}` to the zero-initialized range of integers beginning with `p_result`, where no length is longer than `tp_max_code_length`.
 
+https://en.wikipedia.org/wiki/Package-merge_algorithm
+
 This library is:
 - Single header only
 - No external dependency
